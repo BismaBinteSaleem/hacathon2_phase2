@@ -1,0 +1,9 @@
+fastapi
+sqlmodel
+pydantic
+uvicorn
+python-multipart
+passlib
+python-jose[cryptography]
+psycopg2-binary
+better_auth_sdk # assuming this is available or will be mocked
